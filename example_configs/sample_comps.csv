@@ -1,0 +1,3 @@
+property_name,address,city,state,postal_code,price,units,rentable_sf,transaction_date,asset_type,transaction_status
+Oak Ridge Apartments,500 Oak St,Portland,OR,97205,$5,250,000,60,45000,2024-01-15,multifamily,closed
+Westgate Plaza,1200 Market Ave,Denver,CO,80202,$9,800,000,0,85000,02/20/2024,retail,active
