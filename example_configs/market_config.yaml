@@ -1,0 +1,30 @@
+market:
+  market_name: "Pacific Northwest"
+  geography:
+    cities: ["Portland"]
+  asset_types: ["multifamily", "retail"]
+  date_range:
+    start: "2023-01-01"
+    end: "2024-12-31"
+  unit_range:
+    min: 10
+    max: 300
+  year_built_range:
+    min: 1960
+    max: 2025
+  price_range:
+    min: 1000000
+    max: 20000000
+  keywords:
+    include: ["Class A", "renovated"]
+    exclude: ["auction"]
+
+sources:
+  - name: "local_csv"
+    type: "local_csv"
+    options:
+      csv_path: "example_configs/sample_comps.csv"
+  - name: "template_source"
+    type: "template_source"
+    options:
+      html_path: "tests/fixtures/template_source.html"
